@@ -1,66 +1,66 @@
 {
   "pubmed": {
-    "lastupdate": "2026/12/14 19:12",
-    "dbbuild": "Build-2026.12.14.19.12"
+    "lastupdate": "2026/12/21 06:31",
+    "dbbuild": "Build-2026.12.21.06.31"
   },
   "pmc": {
-    "lastupdate": "2026/12/15 00:23",
-    "dbbuild": "Build-2026.12.15.00.23"
+    "lastupdate": "2026/12/21 11:33",
+    "dbbuild": "Build-2026.12.21.11.33"
   },
   "books": {
-    "lastupdate": "2026/12/14 03:06",
-    "dbbuild": "Build261214-0220.1"
+    "lastupdate": "2026/12/21 02:48",
+    "dbbuild": "Build261221-0205.1"
   },
   "snp": {
     "lastupdate": "2025/03/11 08:22",
     "dbbuild": "Build250306-1408.1"
   },
   "medgen": {
-    "lastupdate": "2026/12/15 00:04",
-    "dbbuild": "Build261214-2342.1"
+    "lastupdate": "2026/12/20 23:48",
+    "dbbuild": "Build261220-2327.1"
   },
   "dbvar": {
     "lastupdate": "2026/09/09 12:46",
     "dbbuild": "Build260903-1545.1"
   },
   "sra": {
-    "lastupdate": "2026/12/14 20:56",
-    "dbbuild": "Build261214-1808m.1"
+    "lastupdate": "2026/12/21 10:17",
+    "dbbuild": "Build261221-0748m.1"
   },
   "clinvar": {
-    "lastupdate": "2026/12/14 18:39",
-    "dbbuild": "Build261209-0515.3"
+    "lastupdate": "2026/12/16 18:46",
+    "dbbuild": "Build261215-2015.4"
   },
   "gene": {
-    "lastupdate": "2026/12/14 09:47",
-    "dbbuild": "Build261213-2335m.1"
+    "lastupdate": "2026/12/21 10:16",
+    "dbbuild": "Build261221-0015m.1"
   },
   "protein": {
-    "lastupdate": "2026/12/14 12:03",
-    "dbbuild": "Build261213-1256m.1"
+    "lastupdate": "2026/12/20 19:37",
+    "dbbuild": "Build261219-1916m.1"
   },
   "cdd": {
     "lastupdate": "2026/12/11 13:44",
     "dbbuild": "Build261211-1320.1"
   },
   "omim": {
-    "lastupdate": "2026/12/14 03:18",
-    "dbbuild": "Build261214-0305.1"
+    "lastupdate": "2026/12/21 03:28",
+    "dbbuild": "Build261221-0305.1"
   },
   "nucleotide": {
-    "lastupdate": "2026/12/14 21:07",
-    "dbbuild": "Build261213-1805m.1"
+    "lastupdate": "2026/12/20 21:06",
+    "dbbuild": "Build261219-1355m.1"
   },
   "gtr": {
-    "lastupdate": "2026/12/14 01:44",
-    "dbbuild": "Build261214-0105.1"
+    "lastupdate": "2026/12/21 01:48",
+    "dbbuild": "Build261221-0110.1"
   },
   "structure": {
-    "lastupdate": "2026/12/09 18:30",
-    "dbbuild": "Build261209-1800.1"
+    "lastupdate": "2026/12/16 19:48",
+    "dbbuild": "Build261216-1900.1"
   },
   "nlmcatalog": {
-    "lastupdate": "2026/12/14 06:56",
-    "dbbuild": "Build261214-0615.1"
+    "lastupdate": "2026/12/21 06:39",
+    "dbbuild": "Build261221-0615.1"
   }
 }
